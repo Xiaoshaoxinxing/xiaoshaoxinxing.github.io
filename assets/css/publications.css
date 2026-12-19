@@ -9,9 +9,9 @@
   --global-footer-text-color: #e8e8e8;
   --global-footer-link-color: #ffffff;
   --global-distill-app-color: #828282; }
-  @media (prefers-color-scheme: dark) {
+  @media screen {
     :root {
-      --global-bg-color: #20212b;
+      --global-bg-color: var(--page-background);
       --global-text-color: #dadbdf;
       --global-theme-color: rgb(36, 150, 203); } }
 
@@ -111,7 +111,7 @@ blockquote {
         border: 1px solid #000000;
         padding: 0.1rem 0.5rem;
         font-size: 0.75rem; }
-        @media (prefers-color-scheme: dark) {
+        @media screen {
           .publications ol.bibliography li .links a.btn {
             color: #ffffff;
             border-color: #ffffff; } }
@@ -204,7 +204,7 @@ blockquote {
 .rank-thcpl { --rank-ink: #644b80; --rank-bg: #f5eff9; --rank-line: #dfcfe9; }
 .venue-ranks a:hover { border-color: currentColor; }
 .venue-ranks a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
-@media (prefers-color-scheme: dark) {
+@media screen {
   .rank-ccf   { --rank-ink: #b9d9fb; --rank-bg: #223549; --rank-line: #3b536a; }
   .rank-core  { --rank-ink: #b8e4ce; --rank-bg: #233a33; --rank-line: #3e5a50; }
   .rank-thcpl { --rank-ink: #e1cbee; --rank-bg: #382d42; --rank-line: #594763; }
@@ -248,8 +248,8 @@ blockquote {
 @media screen {
   .publications [data-tilt] {
     isolation: isolate;
-    --figure-shadow: rgb(29 48 66 / 14%);
-    --figure-ambient: rgb(39 69 96 / 12%);
+    --figure-shadow: rgb(0 4 11 / 38%);
+    --figure-ambient: rgb(0 4 11 / 48%);
   }
   .publications [data-tilt] > a {
     display: block;
@@ -266,12 +266,6 @@ blockquote {
     z-index: 1;
     pointer-events: none;
     box-shadow: 0 2px 4px var(--figure-shadow), 0 3px 7px var(--figure-ambient);
-  }
-}
-@media screen and (prefers-color-scheme: dark) {
-  .publications [data-tilt] {
-    --figure-shadow: rgb(0 4 11 / 38%);
-    --figure-ambient: rgb(0 4 11 / 48%);
   }
   .publications ol.bibliography li .abbr abbr {
     background-color: #1b729e;
