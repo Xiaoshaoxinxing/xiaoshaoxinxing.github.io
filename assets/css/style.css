@@ -1,7 +1,7 @@
 @media screen {
   :root {
     color-scheme: dark;
-    --page-background: #000;
+    --page-background: #0b1b33;
   }
   body {
     background-color: var(--page-background);
